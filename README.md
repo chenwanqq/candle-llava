@@ -1,3 +1,5 @@
+
+
 # candle-llava
 implement LLaVA using candle
 
@@ -17,7 +19,7 @@ Right now I have tested on liuhaotian/llava-v1.6-vicuna-7b and llava-hf/llava-v1
 
 ### single-image
 ```bash
-cargo run  # default args, use liuhaotian/llava-v1.6-vicuna-7b, default-image is image/llava_logo.png, prompt is "is this a cat?"
+cargo run  # default args, use liuhaotian/llava-v1.6-vicuna-7b, default-image is images/llava_logo.png, prompt is "is this a cat?"
 cargo run  -- --image-file "images/llava_v1_5_radar.jpg" --prompt "what does this picture show?"
 cargo run -- --model-path "llava-hf/llava-v1.6-vicuna-7b-hf" # use llava-hf model
 ```
